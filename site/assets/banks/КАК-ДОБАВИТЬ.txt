@@ -1,0 +1,2 @@
+Положите сюда официальные логотипы (SVG или PNG, квадратные), имена: sbp.svg, sber.svg, tbank.svg, alfa.svg, vtb.svg, raiffeisen.svg, gazprombank.svg, sovcombank.svg, rshb.svg, psb.svg, mtsbank.svg, ozonbank.svg, otpbank.svg, uralsib.svg, akbars.svg, mkb.svg
+Берите файлы из брендбуков банков и СБП и соблюдайте их правила использования.
